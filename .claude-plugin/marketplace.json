@@ -1,0 +1,13 @@
+{
+  "name": "elmify",
+  "owner": {
+    "name": "Abdisamad Elmi Yusuf"
+  },
+  "plugins": [
+    {
+      "name": "elmify",
+      "source": "./",
+      "description": "Abdisamad Elmi Yusuf's personal Claude skills."
+    }
+  ]
+}

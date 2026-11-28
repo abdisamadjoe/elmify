@@ -53,10 +53,18 @@
 Run lint + tests before committing.
 
 ## Copy
-See COPY.md for marketing/landing page copy rules.
+See skills/copywriting/SKILL.md for marketing/landing page copy rules.
 
 ## SEO
-See SEO.md for on-page SEO rules.
+See skills/seo/SKILL.md for on-page SEO rules.
 
 ## Design
-See DESIGN.md for typography and design system rules.
+See skills/design-rules/SKILL.md for typography and design system rules.
+
+## Repo layout
+- Skills live in `skills/<name>/SKILL.md`.
+- Plugin config lives in `.claude-plugin/` (`plugin.json`, `marketplace.json`).
+
+## New skills
+- Every new skill gets its own folder under `skills/` with a `SKILL.md` that has `name` (matching the folder) and `description` frontmatter.
+- Every new skill gets listed in the skills table in README.md.

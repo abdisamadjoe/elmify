@@ -1,6 +1,13 @@
-# SEO.md
+---
+name: seo
+description: Use when building or reviewing website pages for on-page SEO, such as title tags, meta descriptions, headings, slugs, alt text and schema markup.
+---
+
+# SEO
 
 Rules for website SEO.
+
+Page copy also follows the `copywriting` skill.
 
 - Title tag structure: Business Name: Tagline. ("Daftari: Track Every Shilling in Seconds" not "Home | Daftari")
 - Meta description under 160 characters, includes the primary keyword and a reason to click. ("Track expenses and invoices in seconds. Free cash book app for African shop owners.")

@@ -1,4 +1,9 @@
-# DESIGN.md
+---
+name: design-rules
+description: Use when designing, building or reviewing UI and visual design, covering typography, color, spacing, layout, components and motion.
+---
+
+# Design Rules
 
 Rules for UI and visual design.
 

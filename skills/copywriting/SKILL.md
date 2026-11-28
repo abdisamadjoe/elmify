@@ -1,4 +1,9 @@
-# COPY.md
+---
+name: copywriting
+description: Use when writing or reviewing website, landing page or marketing copy, such as headlines, CTAs, feature and pricing sections.
+---
+
+# Copywriting
 
 Rules for marketing and landing page copy.
 
